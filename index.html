@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mafa ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Contenido Inicial -->
+        <div id="initial-content">
+            <h1 class="title">Mafa, ¿quieres ser mi San Valentín?</h1>
+            <div class="image-container">
+                <!-- Imagen local generada -->
+                <img src="./cat_asking_love.png" alt="Gato tierno pidiendo amor" id="main-image">
+                <!-- Puedes cambiar esto por un gif URL si prefieres animación -->
+            </div>
+            <div class="buttons-container">
+                <button id="yes-btn">¡Sí! 💖</button>
+                <button id="no-btn">No 😿</button>
+            </div>
+            <p class="signature">Con amor, Ivan</p>
+        </div>
+
+        <!-- Contenido de Éxito (Oculto inicialmente) -->
+        <div id="success-content" class="hidden">
+            <h1 class="title">¡Sabía que dirías que sí! Te amo, Mafa ❤️</h1>
+            <div class="image-container">
+                <!-- Imagen local generada -->
+                <img src="./cats_hugging_love.png" alt="Gatos abrazados">
+            </div>
+            <p class="signature">¡Eres lo mejor!</p>
+        </div>
+    </div>
+
+    <!-- Botón flotante de música (Fuera del container para evitar conflictos con transform) -->
+    <button id="music-control" class="music-btn">🎵</button>
+    <audio id="bg-music" loop>
+        <source src="background_music.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Contenedor para la lluvia de sorpresas -->
+    <div id="rain-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
